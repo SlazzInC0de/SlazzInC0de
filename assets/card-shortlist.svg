@@ -33,9 +33,9 @@
 </style>
   <rect width="900" height="370" fill="#070101"/>
   <rect x="12" y="12" width="876" height="346" fill="#0d0202" stroke="#5a1010"/>
-  <text x="40" y="46" class="t-id">04 · SMART SHORTLISTING ENGINE</text>
-  <circle cx="374" cy="42" r="4" fill="#ff2b2b" class="pulse"/>
-  <text x="386" y="46" class="t-st">HACKATHON · INTERNLOOM</text>
+  <text x="40" y="46" class="t-id">04 · TALENTLENS</text>
+  <circle cx="212" cy="42" r="4" fill="#ff2b2b" class="pulse"/>
+  <text x="224" y="46" class="t-st">HACKATHON · INTERNLOOM</text>
   <text x="860" y="46" text-anchor="end" class="t-rp">-&gt; /smart-shortlisting-engine</text>
   <rect x="40" y="60" width="820" height="1" fill="#3a0808"/>
   <rect class="scan" x="40" y="59.5" width="200" height="2" fill="url(#sweep)"/>

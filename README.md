@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=FF2B2B&center=true&vCenter=true&width=760&lines=%3E+CSE+%40+Manipal+Institute+of+Technology%2C+Bengaluru;%3E+Serverless+data+pipelines+on+Azure+%2B+Terraform;%3E+Semantic+search+with+sentence+embeddings;%3E+Cloud+%7C+AI%2FML+%7C+Data" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=FF2B2B&center=true&vCenter=true&width=760&lines=%3E+CSE+%40+Manipal+Institute+of+Technology%2C+Bengaluru;%3E+Serverless+data+pipelines+on+Azure+%2B+Terraform;%3E+Semantic+search+with+sentence+embeddings;%3E+Building+an+AI+tutor+that+teaches+on+a+whiteboard;%3E+Cloud+%7C+AI%2FML+%7C+Data" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -26,7 +26,8 @@ based_in:   Bengaluru, India
 previously: Summer Intern @ Techible & I3C, IIT Jammu (Jun to Aug 2025)
 focus:      [Cloud & DevOps, AI/ML, Data Engineering & Analytics]
 certified:  AWS Academy Graduate, ML Foundations (Apr 2026)
-currently:  Looking for SWE internships in backend, cloud & data platforms
+building:   Brofessor (AI whiteboard tutor), Kaggle Generalist Gaming Agents
+currently:  Looking for internships in Cloud, AI/ML & Data
 ```
 
 ---
@@ -58,6 +59,7 @@ currently:  Looking for SWE internships in backend, cloud & data platforms
 - ▸ Converts between **regular expressions, λ-NFA, NFA, DFA, minimal DFA, regular grammars, CFGs and NPDAs**
 - ▸ Shows **every intermediate step**, the way you would write it on an answer sheet
 - ▸ Every result is **checked for language equivalence** against its input before it is displayed
+- ▸ Now expanding into **Compiler Design parsing**, shipped in priority-wise releases
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-070101?logo=javascript)
 ![Actions](https://img.shields.io/badge/-GitHub_Actions-070101?logo=githubactions)
@@ -80,9 +82,9 @@ currently:  Looking for SWE internships in backend, cloud & data platforms
 
 ### ▸ MORE BUILDS
 
-<a href="https://github.com/SlazzInC0de/smart-shortlisting-engine"><img src="./assets/card-shortlist.svg?v=1796197149" width="100%" alt="Smart Shortlisting Engine"/></a>
+<a href="https://github.com/SlazzInC0de/smart-shortlisting-engine"><img src="./assets/card-shortlist.svg?v=1796197149" width="100%" alt="TalentLens"/></a>
 
-> **Built for the InternLoom AI Hackathon.** Exact skill parsing plus semantic resume-vs-JD matching on local **all-MiniLM-L6-v2** embeddings. Fully local, zero external API calls, and the top 3 come with reasons.
+> **TalentLens, built for the InternLoom AI Hackathon.** Exact skill parsing plus semantic resume-vs-JD matching on local **all-MiniLM-L6-v2** embeddings. Fully local, zero external API calls, and the top 3 come with reasons. Also published as the free `resume-shortlister` agent skill on **Agensi**.
 
 <a href="https://github.com/SlazzInC0de/Brofessor"><img src="./assets/card-brofessor.svg?v=1796197149" width="100%" alt="Brofessor"/></a>
 
@@ -91,6 +93,8 @@ currently:  Looking for SWE internships in backend, cloud & data platforms
 <a href="https://github.com/SlazzInC0de/gradintern"><img src="./assets/card-gradintern.svg?v=1796197149" width="100%" alt="GradIntern"/></a>
 
 > **Full-stack internship portal** with student, recruiter and admin roles. Stateless **JWT + RBAC** middleware guards every write route on an Express 5 + MongoDB Atlas API, with a React 19 + Tailwind 4 frontend.
+
+> **[Machine Failure Detection](https://github.com/deepikakanna02/mimii)** · Team course project. Audio anomaly detection on the **MIMII** industrial machine-sound dataset, flagging faulty fans, pumps, valves and slide rails from their sound alone.
 
 
 ---

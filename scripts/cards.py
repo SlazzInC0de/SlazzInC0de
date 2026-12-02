@@ -330,7 +330,7 @@ CARDS = {
     "drawtomata": dict(
         name="DRAWTOMATA", status="LIVE · VERCEL", repo="drawtomata",
         headline="Automata conversions, every step on screen.",
-        sub="Regex, finite automata, grammars and NPDAs. Every output is equivalence-checked.",
+        sub="Regex, automata, grammars, NPDAs and compiler parsing. Every output is equivalence-checked.",
         chip_list=["THEORY OF COMPUTATION", "STEP-BY-STEP", "EQUIVALENCE-VERIFIED", "CI"],
         diagram=d_drawtomata,
         metric_items=[("4", "AUTOMATON FORMS"), ("100%", "OUTPUTS VERIFIED"), ("LIVE", "DRAWTOMATA.VERCEL.APP")],
@@ -344,7 +344,7 @@ CARDS = {
         metric_items=[("3,500+", "TITLES INDEXED"), ("2", "DATA SOURCES"), ("5", "CATALOGUES")],
     ),
     "shortlist": dict(
-        name="SMART SHORTLISTING ENGINE", status="HACKATHON · INTERNLOOM", repo="smart-shortlisting-engine",
+        name="TALENTLENS", status="HACKATHON · INTERNLOOM", repo="smart-shortlisting-engine",
         headline="Rank resumes against a JD. Explain every pick.",
         sub="Exact skill parsing fused with local semantic matching. Nothing leaves the machine.",
         chip_list=["ALL-MINILM-L6-V2", "HYBRID NLP", "PRIVACY-FIRST"],
