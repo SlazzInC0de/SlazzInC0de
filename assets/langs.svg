@@ -17,17 +17,17 @@
   <text x="25" y="38" class="t">&gt; Most Used Languages<tspan class="cur">_</tspan></text>
   <clipPath id="bar"><rect x="25" y="58" width="400" height="10" rx="1"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="58" width="166.58" height="10" fill="#ff2b2b"/>
-    <rect x="191.08" y="58" width="108.37" height="10" fill="#d91e1e"/>
-    <rect x="298.95" y="58" width="73.27" height="10" fill="#ff6b6b"/>
-    <rect x="371.71" y="58" width="31.29" height="10" fill="#a31515"/>
-    <rect x="402.50" y="58" width="19.99" height="10" fill="#ff9e9e"/>
-    <rect x="421.99" y="58" width="3.51" height="10" fill="#6e0e0e"/>
+    <rect x="25.00" y="58" width="151.01" height="10" fill="#ff2b2b"/>
+    <rect x="175.51" y="58" width="114.57" height="10" fill="#d91e1e"/>
+    <rect x="289.58" y="58" width="79.53" height="10" fill="#ff6b6b"/>
+    <rect x="368.61" y="58" width="33.10" height="10" fill="#a31515"/>
+    <rect x="401.21" y="58" width="21.11" height="10" fill="#ff9e9e"/>
+    <rect x="421.82" y="58" width="3.68" height="10" fill="#6e0e0e"/>
   </g>
-  <g class="row" style="animation-delay:150ms"><rect x="26" y="92" width="10" height="10" fill="#ff2b2b"/><text x="45" y="102" class="v">HTML</text><text x="216" y="102" class="l" text-anchor="end">41.5%</text></g>
-  <g class="row" style="animation-delay:250ms"><rect x="236" y="92" width="10" height="10" fill="#d91e1e"/><text x="255" y="102" class="v">JavaScript</text><text x="426" y="102" class="l" text-anchor="end">27.0%</text></g>
-  <g class="row" style="animation-delay:350ms"><rect x="26" y="124" width="10" height="10" fill="#ff6b6b"/><text x="45" y="134" class="v">Python</text><text x="216" y="134" class="l" text-anchor="end">18.2%</text></g>
-  <g class="row" style="animation-delay:450ms"><rect x="236" y="124" width="10" height="10" fill="#a31515"/><text x="255" y="134" class="v">TypeScript</text><text x="426" y="134" class="l" text-anchor="end">7.7%</text></g>
-  <g class="row" style="animation-delay:550ms"><rect x="26" y="156" width="10" height="10" fill="#ff9e9e"/><text x="45" y="166" class="v">CSS</text><text x="216" y="166" class="l" text-anchor="end">4.9%</text></g>
+  <g class="row" style="animation-delay:150ms"><rect x="26" y="92" width="10" height="10" fill="#ff2b2b"/><text x="45" y="102" class="v">HTML</text><text x="216" y="102" class="l" text-anchor="end">37.6%</text></g>
+  <g class="row" style="animation-delay:250ms"><rect x="236" y="92" width="10" height="10" fill="#d91e1e"/><text x="255" y="102" class="v">JavaScript</text><text x="426" y="102" class="l" text-anchor="end">28.5%</text></g>
+  <g class="row" style="animation-delay:350ms"><rect x="26" y="124" width="10" height="10" fill="#ff6b6b"/><text x="45" y="134" class="v">Python</text><text x="216" y="134" class="l" text-anchor="end">19.8%</text></g>
+  <g class="row" style="animation-delay:450ms"><rect x="236" y="124" width="10" height="10" fill="#a31515"/><text x="255" y="134" class="v">TypeScript</text><text x="426" y="134" class="l" text-anchor="end">8.1%</text></g>
+  <g class="row" style="animation-delay:550ms"><rect x="26" y="156" width="10" height="10" fill="#ff9e9e"/><text x="45" y="166" class="v">CSS</text><text x="216" y="166" class="l" text-anchor="end">5.2%</text></g>
   <g class="row" style="animation-delay:650ms"><rect x="236" y="156" width="10" height="10" fill="#6e0e0e"/><text x="255" y="166" class="v">Java</text><text x="426" y="166" class="l" text-anchor="end">0.8%</text></g>
 </svg>
