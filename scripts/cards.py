@@ -154,9 +154,9 @@ def d_stratoflow():
     y, h = 178, 44
     xs = [40, 205, 370, 555, 720]
     ws = [140, 140, 160, 140, 140]
-    labels = [("CSV UPLOAD", "blob storage"), ("TRIGGER", "azure function"),
-              ("VALIDATE", "pandera schemas"), ("PARQUET", "columnar sink"),
-              ("SYNAPSE SQL", "openrowset")]
+    labels = [("SENSOR FLEET", "openaq emulator"), ("EVENT HUBS", "stream ingest"),
+              ("VALIDATE + DEDUP", "azure function"), ("PARQUET LAKE", "date/city partitions"),
+              ("SYNAPSE SQL", "live dashboard")]
     s = []
     for i in range(4):
         x1 = xs[i] + ws[i]
@@ -164,12 +164,14 @@ def d_stratoflow():
         s.append(wire(f"M{x1},{y + h / 2} L{x2},{y + h / 2}", packets=2, dur=1.6, begin=i * 0.4))
     for i, (lab, sb) in enumerate(labels):
         s.append(node(xs[i], y, ws[i], h, lab, sb, hl=(i * 0.8, 4.0)))
-    # quarantine branch for malformed rows
+    # dead-letter branch for corrupt packets
     qx = xs[2] + ws[2] / 2
     s.append(wire(f"M{qx},{y + h} L{qx},{y + h + 30} L{qx + 130},{y + h + 30}", packets=1, dur=2.4, begin=1.2))
     s.append(f'<rect x="{qx + 130}" y="{y + h + 18}" width="150" height="26" fill="none" stroke="{RED}" stroke-dasharray="3 3"/>')
-    s.append(f'<text x="{qx + 205}" y="{y + h + 35}" text-anchor="middle" class="t-ok">QUARANTINE</text>')
-    s.append(f'<text x="{qx + 292}" y="{y + h + 35}" class="t-sm">bad rows split out</text>')
+    s.append(f'<text x="{qx + 205}" y="{y + h + 35}" text-anchor="middle" class="t-ok">DEAD LETTER</text>')
+    s.append(f'<text x="{qx + 292}" y="{y + h + 35}" class="t-sm">replayable</text>')
+    # chaos injected at the fleet
+    s.append(f'<text x="40" y="{y + h + 35}" class="t-sm">chaos: dupes, reorder, late, corrupt</text>')
     return "".join(s)
 
 
@@ -283,7 +285,7 @@ def d_gradintern():
 def d_brofessor():
     y = 172
     s = []
-    steps = [("SLIDES / PDF", "your material"), ("CONCEPTS", "scan + plan"),
+    steps = [("SLIDES / PDF", "your material"), ("FIGURE CNN", "pick drawable"),
              ("BOARD PLAN", "what to draw")]
     w, gap = 132, 26
     for i in range(len(steps) - 1):
@@ -320,12 +322,12 @@ def d_brofessor():
 
 CARDS = {
     "stratoflow": dict(
-        name="STRATOFLOW", status="PIPELINE · AZURE", repo="stratoflow",
-        headline="Serverless ETL that refuses to drop a batch.",
-        sub="Upload a CSV, an Azure Function validates, transforms and lands it as queryable Parquet.",
-        chip_list=["AZURE FUNCTIONS", "PANDERA", "PARQUET", "SYNAPSE SQL", "TERRAFORM"],
+        name="STRATOFLOW", status="LIVE · AZURE", repo="stratoflow",
+        headline="A streaming pipeline that never loses a reading.",
+        sub="Sensor packets through Event Hubs into a partitioned lake. No loss, no double counting.",
+        chip_list=["EVENT HUBS", "AZURE FUNCTIONS", "PARQUET", "SYNAPSE SQL", "TERRAFORM"],
         diagram=d_stratoflow,
-        metric_items=[("61.7%", "SMALLER STORAGE"), ("96%", "TEST COVERAGE"), ("100%", "INFRA AS CODE")],
+        metric_items=[("0", "READINGS LOST"), ("0", "DUPLICATES"), ("96.2%", "LESS DATA SCANNED"), ("91%", "TEST COVERAGE")],
     ),
     "drawtomata": dict(
         name="DRAWTOMATA", status="LIVE · VERCEL", repo="drawtomata",
@@ -335,13 +337,13 @@ CARDS = {
         diagram=d_drawtomata,
         metric_items=[("4", "AUTOMATON FORMS"), ("100%", "OUTPUTS VERIFIED"), ("LIVE", "DRAWTOMATA.VERCEL.APP")],
     ),
-    "imazin": dict(
-        name="IMAZINTHECOMICS", status="SEARCH · SEMANTIC", repo="imazinthecomicz",
-        headline="Describe the story. Get the comic.",
-        sub="Sentence embeddings + a hybrid ranker over manga, manhwa, Marvel, DC and Western titles.",
-        chip_list=["SENTENCE EMBEDDINGS", "HYBRID RANKING", "FASTAPI", "NEXT.JS"],
-        diagram=d_imazin,
-        metric_items=[("3,500+", "TITLES INDEXED"), ("2", "DATA SOURCES"), ("5", "CATALOGUES")],
+    "brofessor": dict(
+        name="BROFESSOR", status="LIVE BETA · AI + ML", repo="Brofessor",
+        headline="An AI professor that teaches on a whiteboard.",
+        sub="Upload slides or a PDF. It plans the lesson, draws it stroke by stroke and takes doubts.",
+        chip_list=["LLM PIPELINE", "CNN FIGURE CLASSIFIER", "EN / HINGLISH", "DOUBT CHAT"],
+        diagram=d_brofessor,
+        metric_items=[("99%", "STEPS VALID 1ST TRY"), ("20/20", "DOUBTS ANSWERED"), ("-52%", "VISION CALLS (ML)")],
     ),
     "shortlist": dict(
         name="TALENTLENS", status="HACKATHON · INTERNLOOM", repo="smart-shortlisting-engine",
@@ -351,6 +353,14 @@ CARDS = {
         diagram=d_shortlist,
         metric_items=[("0", "EXTERNAL API CALLS"), ("100%", "LOCAL INFERENCE"), ("TOP 3", "EXPLAINED")],
     ),
+    "imazin": dict(
+        name="IMAZINTHECOMICS", status="SEARCH · SEMANTIC", repo="imazinthecomicz",
+        headline="Describe the story. Get the comic.",
+        sub="Sentence embeddings + a hybrid ranker over manga, manhwa, Marvel, DC and Western titles.",
+        chip_list=["SENTENCE EMBEDDINGS", "HYBRID RANKING", "FASTAPI", "NEXT.JS"],
+        diagram=d_imazin,
+        metric_items=[("3,500+", "TITLES INDEXED"), ("2", "DATA SOURCES"), ("5", "CATALOGUES")],
+    ),
     "gradintern": dict(
         name="GRADINTERN", status="FULL-STACK · REST", repo="gradintern",
         headline="An internship portal with real access control.",
@@ -358,14 +368,6 @@ CARDS = {
         chip_list=["REACT 19", "EXPRESS 5", "MONGODB ATLAS", "JWT + RBAC"],
         diagram=d_gradintern,
         metric_items=[("15", "API TESTS"), ("100%", "ROUTE COVERAGE"), ("~1 ms", "P50 API OVERHEAD")],
-    ),
-    "brofessor": dict(
-        name="BROFESSOR", status="IN DEVELOPMENT", repo="Brofessor",
-        headline="An AI tutor that teaches on a whiteboard.",
-        sub="Feed it slides or a PDF. It plans the lesson, draws it and explains it like a professor.",
-        chip_list=["AI TUTOR", "STROKE RENDERING", "EN / HINGLISH", "DOUBT CHAT"],
-        diagram=d_brofessor,
-        metric_items=[("0", "GENERATED IMAGES"), ("2", "NARRATION LANGUAGES"), ("PDF/PPT", "INPUT MATERIAL")],
     ),
 }
 

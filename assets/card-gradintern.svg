@@ -33,7 +33,7 @@
 </style>
   <rect width="900" height="370" fill="#070101"/>
   <rect x="12" y="12" width="876" height="346" fill="#0d0202" stroke="#5a1010"/>
-  <text x="40" y="46" class="t-id">05 · GRADINTERN</text>
+  <text x="40" y="46" class="t-id">06 · GRADINTERN</text>
   <circle cx="212" cy="42" r="4" fill="#ff2b2b" class="pulse"/>
   <text x="224" y="46" class="t-st">FULL-STACK · REST</text>
   <text x="860" y="46" text-anchor="end" class="t-rp">-&gt; /gradintern</text>
